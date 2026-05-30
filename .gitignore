@@ -1,0 +1,17 @@
+# Large model files
+model/
+
+# Large dataset folders
+data/brain_tumor/
+data/heart/
+data/liver_cirrhosis/
+data/lung_cancer/
+
+# Temp/scratch files
+shit/
+tempCodeRunnerFile.py
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/git push -u origin main
